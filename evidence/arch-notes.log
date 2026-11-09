@@ -25,3 +25,6 @@
     ??  tests/test_zh2en_config.py
     ??  tests/test_zh_detect.py
     ??  tests/test_zh_en.py
+2026-11-09T14:10:35	结构变化：
+    ??  tests/test_trigger.py
+    ??  translator_trigger.py

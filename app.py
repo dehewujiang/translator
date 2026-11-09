@@ -2,7 +2,7 @@
 [INPUT] 用户复制的英文剪贴板文本（Ctrl+C 复制后，轻点一下 Ctrl 触发）
 [OUTPUT] 小弹窗显示中文翻译，可一键复制译文
 [POS] 展示层/适配器：build_intent 把操作变成意图，run_intent 拿回结果，按类型渲染
-[PROTOCOL] 启动隐藏 + Ctrl 轻点(<400ms)触发 + 1200ms 防抖；请求号+取消事件（新的顶掉旧的）；流式首段回来才弹窗；窗口高度按内容自适应；关窗口=藏后台，退出才真正退出；点外面立刻藏起；托盘常驻右下角
+[PROTOCOL] 启动隐藏 + Ctrl 双击(两下轻点,窗口500ms)触发 + 1200ms 防抖；请求号+取消事件（新的顶掉旧的）；流式首段回来才弹窗；窗口高度按内容自适应；关窗口=藏后台，退出才真正退出；点外面立刻藏起；托盘常驻右下角
 """
 
 import ctypes
@@ -80,11 +80,10 @@ from translator_layout import (
     _算原文高度, _算窗口高度, _钳制窗口高度,
 )
 from translator_scale import px, tk_scaling
+from translator_trigger import 处理 as 处理轻点, 新状态 as 新触发状态, 是控制键
 from translator_settings_window import SettingsWindowMixin
 
 HAS_TRAY = HAS_PYSTRAY and HAS_PIL
-DEBOUNCE_MS = 1200
-TAP_MAX_MS = 400
 SINGLETON_HOST = "127.0.0.1"
 SINGLETON_PORT = 51237
 GA_ROOT = 2
@@ -220,11 +219,9 @@ class App(SettingsWindowMixin):
         self._corners = {}
         self._corner_imgs = {}
 
-        self.last_trigger = 0.0
         self.last_clip = ""
         self.keyboard_ok = False
-        self._ctrl_down_t = None
-        self._ctrl_combo = False
+        self._trigger_state = 新触发状态()
         self._request_id = 0
         self._cancel_event = None
         self._popup_on_first_chunk = False
@@ -1464,38 +1461,30 @@ class App(SettingsWindowMixin):
         return "break"
 
     def _on_ctrl_down(self, _e):
-        self._ctrl_down_t = time.time()
-        self._ctrl_combo = False
+        处理轻点(self._trigger_state, ("按下", time.time()))
 
     def _on_any_key(self, e):
         try:
             name = (getattr(e, "name", "") or "").lower()
         except Exception:
             return
-        if self._ctrl_down_t is None:
+        if 是控制键(name):
             return
-        if name not in ("ctrl", "left ctrl", "right ctrl", ""):
-            self._ctrl_combo = True
+        # 两下轻点之间敲任何别的键都视为"在做别的操作"，等待态取消
+        处理轻点(self._trigger_state, ("旁键", time.time(), name))
 
     def _on_ctrl_up(self, _e):
-        if self._ctrl_down_t is None:
-            return
-        held = (time.time() - self._ctrl_down_t) * 1000
-        self._ctrl_down_t = None
-        if held > TAP_MAX_MS:
-            return
         try:
-            if getattr(self, "_ctrl_combo", False):
-                return
-            if keyboard.is_pressed("c") or keyboard.is_pressed("v") or keyboard.is_pressed("x"):
-                return
+            钳制正按 = bool(
+                keyboard.is_pressed("c")
+                or keyboard.is_pressed("v")
+                or keyboard.is_pressed("x")
+            )
         except Exception:
-            pass
-        now = time.time() * 1000
-        if now - self.last_trigger < DEBOUNCE_MS:
-            return
-        self.last_trigger = now
-        self.root.after(0, lambda: self.on_manual(from_hotkey=True))
+            钳制正按 = False
+        _, 动作 = 处理轻点(self._trigger_state, ("抬起", time.time(), 钳制正按))
+        if 动作 == "翻译":
+            self.root.after(0, lambda: self.on_manual(from_hotkey=True))
 
     def _poll_clip(self):
         try:

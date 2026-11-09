@@ -1,0 +1,17 @@
+{
+  "task": "Ctrl 触发改双击（两次合格轻点，窗口 500ms）",
+  "level": "L2",
+  "level_reason": "行为改动集中在 app.py 接线 + 新增纯逻辑模块 translator_trigger.py + tests；无数据/对外接口变更，git restore 可回退；红绿齐",
+  "changed": [
+    "translator_trigger.py（新增：轻点状态机纯逻辑，TAP_MAX_MS=400 / DOUBLE_TAP_MS=500 / DEBOUNCE_MS=1200）",
+    "app.py（接线上重写三个钩子回调；DEBOUNCE_MS/TAP_MAX_MS 常量挪进 trigger 模块；头注释协议行同步）",
+    "tests/test_trigger.py（新增 14 条：10 条纯逻辑 + 4 条接线）",
+    "AGENTS.md / README.md（模块表与小技巧同步）"
+  ],
+  "commands": [
+    "python -m unittest tests.test_trigger          # 红(1 error, 模块缺失) → 红(5 failure, 接线未做) → 14 OK",
+    "python -m unittest discover -s tests          # 133 tests OK"
+  ],
+  "exit_codes": [0, 0],
+  "notes": "旧挡板语义逐条保留：长按 400ms、按住期间任何别的键（组合挡板）、抬起时 C/V/X 正按、触发后 1200ms 防抖；新增'两下之间敲任何键取消等待'。真实系统按键未注入验证：触发会吃掉用户实例的剪贴板翻译（产生 API 费用），以接线级测试兜底（keyboard 钩子注册代码未变，仅回调内容替换）。"
+}

@@ -1,0 +1,126 @@
+C:\Users\Administrator\AppData\Roaming\Python\Python313\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.6.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+test_401鏄瘑閽ラ棶棰樹笖涓嶅彲閲嶈瘯 (test_domain.澶辫触鍒嗙被娴嬭瘯.test_401鏄瘑閽ラ棶棰樹笖涓嶅彲閲嶈瘯) ... ok
+test_404鏄湴鍧€鎴栨ā鍨嬮棶棰?(test_domain.澶辫触鍒嗙被娴嬭瘯.test_404鏄湴鍧€鎴栨ā鍨嬮棶棰? ... ok
+test_429鏄檺娴佷笖鍙噸璇?(test_domain.澶辫触鍒嗙被娴嬭瘯.test_429鏄檺娴佷笖鍙噸璇? ... ok
+test_500鏄湇鍔＄闂涓斿彲閲嶈瘯 (test_domain.澶辫触鍒嗙被娴嬭瘯.test_500鏄湇鍔＄闂涓斿彲閲嶈瘯) ... ok
+test_鍏朵粬鐘舵€佺爜褰掓湇鍔＄ (test_domain.澶辫触鍒嗙被娴嬭瘯.test_鍏朵粬鐘舵€佺爜褰掓湇鍔＄) ... ok
+test_鍗曡瘝杩斿洖璇嶅吀瀵硅薄 (test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_鍗曡瘝杩斿洖璇嶅吀瀵硅薄) ... ok
+test_鍙ュ瓙杩斿洖璇戞枃瀵硅薄 (test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_鍙ュ瓙杩斿洖璇戞枃瀵硅薄) ... ok
+test_宸茬煡澶辫触鍘熸牱浼犻€?(test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_宸茬煡澶辫触鍘熸牱浼犻€? ... ok
+test_鏈煡寮傚父鏀舵暃鎴愬け璐ュ璞?(test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_鏈煡寮傚父鏀舵暃鎴愬け璐ュ璞? ... ok
+test_绌烘枃鏈笉璋冩帴鍙?(test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_绌烘枃鏈笉璋冩帴鍙? ... ok
+test_璇嶅吀甯︿唬鐮佸洿鏍忎篃鑳借В鏋?(test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_璇嶅吀甯︿唬鐮佸洿鏍忎篃鑳借В鏋? ... ok
+test_璇嶅吀杩斿洖鏍煎紡涓嶅鏃朵繚鐣欏師鏂?(test_domain.缁撴灉鍒嗘淳娴嬭瘯.test_璇嶅吀杩斿洖鏍煎紡涓嶅鏃朵繚鐣欏師鏂? ... ok
+test_涓よ竟鏍囩偣浼氬幓鎺?(test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_涓よ竟鏍囩偣浼氬幓鎺? ... ok
+test_涓枃涓嶆槸鍗曡瘝 (test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_涓枃涓嶆槸鍗曡瘝) ... ok
+test_鍗曚釜瀛楁瘝涓嶇畻鍗曡瘝 (test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_鍗曚釜瀛楁瘝涓嶇畻鍗曡瘝) ... ok
+test_鍙ュ瓙璧扮炕璇?(test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_鍙ュ瓙璧扮炕璇? ... ok
+test_鎾囧彿鍜岃繛瀛楃绠楀崟璇?(test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_鎾囧彿鍜岃繛瀛楃绠楀崟璇? ... ok
+test_鏁板瓧涓嶆槸鍗曡瘝 (test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_鏁板瓧涓嶆槸鍗曡瘝) ... ok
+test_鏅€氬崟璇嶈蛋璇嶅吀 (test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_鏅€氬崟璇嶈蛋璇嶅吀) ... ok
+test_绌烘枃鏈繚鐣欎负绌?(test_domain.璇嶅彞鍒ゅ畾娴嬭瘯.test_绌烘枃鏈繚鐣欎负绌? ... ok
+test_宸﹀彸鎷栧鏈変笅闄愪笖搴曟爮涓嶈秺鐣?(test_drag_fit.鎷栫煯涓嶅帇鎸夐挳.test_宸﹀彸鎷栧鏈変笅闄愪笖搴曟爮涓嶈秺鐣? ... ok
+test_寰€涓婃嫋鍒板簳搴曟爮浠嶅湪鍗＄墖鍐?(test_drag_fit.鎷栫煯涓嶅帇鎸夐挳.test_寰€涓婃嫋鍒板簳搴曟爮浠嶅湪鍗＄墖鍐? ... ok
+test_鎷栫煯鍐嶆嫋楂樺師鏂囨鎭㈠ (test_drag_fit.鎷栫煯涓嶅帇鎸夐挳.test_鎷栫煯鍐嶆嫋楂樺師鏂囨鎭㈠) ... ok
+test_璇戞枃鍖哄彧璇讳笖绋嬪簭杩樿兘鍐欏叆 (test_drag_fit.鎷栫煯涓嶅帇鎸夐挳.test_璇戞枃鍖哄彧璇讳笖绋嬪簭杩樿兘鍐欏叆) ... ok
+test_1琛屽唴瀹瑰洖鏈€灏忛珮搴?(test_layout.鏃犺竟妗嗗崱鐗囪妭濂忔祴璇?test_1琛屽唴瀹瑰洖鏈€灏忛珮搴? ... ok
+test_6琛岃瘧鏂囨拺楂樼獥鍙?(test_layout.鏃犺竟妗嗗崱鐗囪妭濂忔祴璇?test_6琛岃瘧鏂囨拺楂樼獥鍙? ... ok
+test_鍥哄畾閾瓑浜?03 (test_layout.鏃犺竟妗嗗崱鐗囪妭濂忔祴璇?test_鍥哄畾閾瓑浜?03) ... ok
+test_鍥哄畾閾瓑浜庢枃妗ｅ寲鍨傜洿鑺傚涔嬪拰 (test_layout.鏃犺竟妗嗗崱鐗囪妭濂忔祴璇?test_鍥哄畾閾瓑浜庢枃妗ｅ寲鍨傜洿鑺傚涔嬪拰) ... ok
+test_瓒呴暱鍐呭浠嶅崱灞忓箷涓婇檺 (test_layout.鏃犺竟妗嗗崱鐗囪妭濂忔祴璇?test_瓒呴暱鍐呭浠嶅崱灞忓箷涓婇檺) ... ok
+test_椤舵爮涓庡師鏂囪楂樺害绛変簬鍥炬爣鎸夐挳灏哄 (test_layout.鏃犺竟妗嗗崱鐗囪妭濂忔祴璇?test_椤舵爮涓庡師鏂囪楂樺害绛変簬鍥炬爣鎸夐挳灏哄) ... ok
+test_鍘熸枃楂樺害绛変簬鏂囨湰鍔?8鍍忕礌 (test_layout.绐楀彛楂樺害娴嬭瘯.test_鍘熸枃楂樺害绛変簬鏂囨湰鍔?8鍍忕礌) ... ok
+test_灏忓睆涔熶笉浣庝簬鏈€灏忛珮搴?(test_layout.绐楀彛楂樺害娴嬭瘯.test_灏忓睆涔熶笉浣庝簬鏈€灏忛珮搴? ... ok
+test_鐭唴瀹逛繚鎸佹渶灏忛珮搴?(test_layout.绐楀彛楂樺害娴嬭瘯.test_鐭唴瀹逛繚鎸佹渶灏忛珮搴? ... ok
+test_绌哄師鏂囪嚦灏戠暀涓€琛屽姞18鍍忕礌 (test_layout.绐楀彛楂樺害娴嬭瘯.test_绌哄師鏂囪嚦灏戠暀涓€琛屽姞18鍍忕礌) ... ok
+test_琛屾暟涓洪浂褰撲綔涓€琛?(test_layout.绐楀彛楂樺害娴嬭瘯.test_琛屾暟涓洪浂褰撲綔涓€琛? ... ok
+test_瓒呴暱鍐呭涓嶈秴杩囧睆骞曚笂闄?(test_layout.绐楀彛楂樺害娴嬭瘯.test_瓒呴暱鍐呭涓嶈秴杩囧睆骞曚笂闄? ... ok
+test_闀垮唴瀹规寜琛屾暟鍙橀珮 (test_layout.绐楀彛楂樺害娴嬭瘯.test_闀垮唴瀹规寜琛屾暟鍙橀珮) ... ok
+test_AltQ璋冨嚭鍚庡厜鏍囪惤鍦ㄥ師鏂囨 (test_manual.缈昏瘧鎸夐挳浼樺厛妗嗛噷鎵撶殑瀛?test_AltQ璋冨嚭鍚庡厜鏍囪惤鍦ㄥ師鏂囨) ... ok
+test_鍘熸枃妗嗗洖杞︾洿鎺ョ炕璇?(test_manual.缈昏瘧鎸夐挳浼樺厛妗嗛噷鎵撶殑瀛?test_鍘熸枃妗嗗洖杞︾洿鎺ョ炕璇? ... ok
+test_妗嗛噷鎵撶殑瀛椾笉琚壀璐存澘瑕嗙洊 (test_manual.缈昏瘧鎸夐挳浼樺厛妗嗛噷鎵撶殑瀛?test_妗嗛噷鎵撶殑瀛椾笉琚壀璐存澘瑕嗙洊) ... ok
+test_杞荤偣Ctrl杩樻槸缈诲壀璐存澘 (test_manual.缈昏瘧鎸夐挳浼樺厛妗嗛噷鎵撶殑瀛?test_杞荤偣Ctrl杩樻槸缈诲壀璐存澘) ... ok
+test_澶辫触鏃剁粰澶辫触鎻愮ず (test_p2.娴嬭瘯杩炴帴.test_澶辫触鏃剁粰澶辫触鎻愮ず) ... ok
+test_鎴愬姛鏃剁粰姝ｅ父鎻愮ず (test_p2.娴嬭瘯杩炴帴.test_鎴愬姛鏃剁粰姝ｅ父鎻愮ず) ... ok
+test_缂哄瓧娈典笉鍙戣姹?(test_p2.娴嬭瘯杩炴帴.test_缂哄瓧娈典笉鍙戣姹? ... ok
+test_褰撳墠妯″紡鏂囧瓧鍜屽浘鏍囧娓呮 (test_p2.璋冭壊鏉垮姣斿害.test_褰撳墠妯″紡鏂囧瓧鍜屽浘鏍囧娓呮) ... ok
+test_鐣岄潰涓嶈鐢ㄥ搧绾㈣壊 (test_p2.璋冭壊鏉垮姣斿害.test_鐣岄潰涓嶈鐢ㄥ搧绾㈣壊) ... ok
+test_鐐逛竴涓嬫樉绀哄啀鐐逛竴涓嬮殣钘?(test_p2.閽ュ寵鏄鹃殣.test_鐐逛竴涓嬫樉绀哄啀鐐逛竴涓嬮殣钘? ... ok
+test_401鎶涘瘑閽ュけ璐?(test_provider.璇锋眰娴嬭瘯.test_401鎶涘瘑閽ュけ璐? ... ok
+test_鍐呭涓虹┖杩斿洖绌轰覆 (test_provider.璇锋眰娴嬭瘯.test_鍐呭涓虹┖杩斿洖绌轰覆) ... ok
+test_鍙栨秷鍚庝笉鍐嶇户缁娴?(test_provider.璇锋眰娴嬭瘯.test_鍙栨秷鍚庝笉鍐嶇户缁娴? ... ok
+test_鎺ュ彛鍦板潃鏈熬鏂滄潬涓嶄細鎷煎嚭鍙屾枩鏉?(test_provider.璇锋眰娴嬭瘯.test_鎺ュ彛鍦板潃鏈熬鏂滄潬涓嶄細鎷煎嚭鍙屾枩鏉? ... ok
+test_娴佸紡UTF8涓枃涓嶄贡鐮?(test_provider.璇锋眰娴嬭瘯.test_娴佸紡UTF8涓枃涓嶄贡鐮? ... ok
+test_娴佸紡蹇界暐绌鸿鍧忚鍜屼簨浠惰 (test_provider.璇锋眰娴嬭瘯.test_娴佸紡蹇界暐绌鸿鍧忚鍜屼簨浠惰) ... ok
+test_娴佸紡閫愭鍥炶皟绱鏂囨湰 (test_provider.璇锋眰娴嬭瘯.test_娴佸紡閫愭鍥炶皟绱鏂囨湰) ... ok
+test_缃戠粶寮傚父鎶涚綉缁滃け璐?(test_provider.璇锋眰娴嬭瘯.test_缃戠粶寮傚父鎶涚綉缁滃け璐? ... ok
+test_杩斿洖缁撴瀯涓嶅鎶涜В鏋愬け璐?(test_provider.璇锋眰娴嬭瘯.test_杩斿洖缁撴瀯涓嶅鎶涜В鏋愬け璐? ... ok
+test_闈炴祦寮忚繑鍥炲幓鎺変袱绔┖鐧?(test_provider.璇锋眰娴嬭瘯.test_闈炴祦寮忚繑鍥炲幓鎺変袱绔┖鐧? ... ok
+test_鍥涜闀滃儚瀵圭О (test_resize.鍥涜瀵圭О.test_鍥涜闀滃儚瀵圭О) ... ok
+test_澶栬閫忔槑鍐呴噷鐧?(test_resize.鍥涜瀵圭О.test_澶栬閫忔槑鍐呴噷鐧? ... ok
+test_鏈変换涓€闃绘尅灏变笉钘?(test_resize.閽変綇閫昏緫.test_鏈変换涓€闃绘尅灏变笉钘? ... ok
+test_娌￠拤涓旀潯浠跺叏婊¤冻鎵嶈棌 (test_resize.閽変綇閫昏緫.test_娌￠拤涓旀潯浠跺叏婊¤冻鎵嶈棌) ... ok
+test_閽変綇鏃朵竴寰嬩笉钘?(test_resize.閽変綇閫昏緫.test_閽変綇鏃朵竴寰嬩笉钘? ... ok
+test_鍖洪棿鍐呭師鏍疯繑鍥?(test_resize.楂樺害閽冲埗.test_鍖洪棿鍐呭師鏍疯繑鍥? ... ok
+test_杩囩煯閽冲埌鏈€灏忛珮 (test_resize.楂樺害閽冲埗.test_杩囩煯閽冲埌鏈€灏忛珮) ... ok
+test_杩囬珮閽冲埌灞忓箷涓婇檺 (test_resize.楂樺害閽冲埗.test_杩囬珮閽冲埌灞忓箷涓婇檺) ... ok
+test_DPAPI鍔犺В瀵嗗線杩?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_DPAPI鍔犺В瀵嗗線杩? ... ok
+test_淇濆瓨鍚庣鐩樹笉鍚槑鏂囬挜鍖欎笖鑳借鍥?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_淇濆瓨鍚庣鐩樹笉鍚槑鏂囬挜鍖欎笖鑳借鍥? ... ok
+test_淇濆瓨褰撳墠鏂规涓嶄紶鎻愮ず璇嶆椂淇濈暀鍘熷€?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_淇濆瓨褰撳墠鏂规涓嶄紶鎻愮ず璇嶆椂淇濈暀鍘熷€? ... ok
+test_淇濆瓨鏂规涓嶅垏鎹㈠綋鍓?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_淇濆瓨鏂规涓嶅垏鎹㈠綋鍓? ... ok
+test_鎹熷潖閰嶇疆鍏堝浠藉啀鍥為粯璁?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_鎹熷潖閰嶇疆鍏堝浠藉啀鍥為粯璁? ... ok
+test_鏃у崟灞傞厤缃縼绉诲埌鏂扮洰褰曞苟鐣欏浠?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_鏃у崟灞傞厤缃縼绉诲埌鏂扮洰褰曞苟鐣欏浠? ... ok
+test_鏃у鏂规閰嶇疆杩佺Щ淇濈暀褰撳墠鏂规 (test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_鏃у鏂规閰嶇疆杩佺Щ淇濈暀褰撳墠鏂规) ... ok
+test_鏈€鍚庝竴涓柟妗堜笉鑳藉垹 (test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_鏈€鍚庝竴涓柟妗堜笉鑳藉垹) ... ok
+test_鏈厤缃柟妗堜笉鑳藉垏鎹?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_鏈厤缃柟妗堜笉鑳藉垏鎹? ... ok
+test_閰嶇疆鏂囦欢浣嶄簬閰嶇疆鐩綍 (test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_閰嶇疆鏂囦欢浣嶄簬閰嶇疆鐩綍) ... ok
+test_棣栨鍔犺浇寤洪粯璁ら厤缃?(test_settings.閰嶇疆瀛樺偍娴嬭瘯.test_棣栨鍔犺浇寤洪粯璁ら厤缃? ... ok
+test_璇㈤棶妗嗗嚭閿欐椂涓嶅叧 (test_settings_guard.鍏崇獥寮傚父璺緞.test_璇㈤棶妗嗗嚭閿欐椂涓嶅叧) ... ok
+test_鏈夋敼鍔ㄧ偣鍙栨秷涓嶅叧 (test_settings_guard.鍏崇獥鎻愰啋.test_鏈夋敼鍔ㄧ偣鍙栨秷涓嶅叧) ... ok
+test_鏈夋敼鍔ㄧ偣纭畾灏卞叧 (test_settings_guard.鍏崇獥鎻愰啋.test_鏈夋敼鍔ㄧ偣纭畾灏卞叧) ... ok
+test_娌℃敼鍔ㄧ洿鎺ュ叧 (test_settings_guard.鍏崇獥鎻愰啋.test_娌℃敼鍔ㄧ洿鎺ュ叧) ... ok
+test_璇㈤棶妗嗗嚭閿欐椂涓嶅垹 (test_settings_guard.鍏崇獥鎻愰啋.test_璇㈤棶妗嗗嚭閿欐椂涓嶅垹) ... ok
+test_鐐瑰彇娑堜笉鍒?(test_settings_guard.鍒犻櫎浜屾纭.test_鐐瑰彇娑堜笉鍒? ... ok
+test_鐐圭‘瀹氭墠鍒?(test_settings_guard.鍒犻櫎浜屾纭.test_鐐圭‘瀹氭墠鍒? ... ok
+test_閫変腑鍒殑鏂规鏃舵鍦ㄧ敤浠嶈摑_鍏朵綑姝ｅ父 (test_settings_list.鍒楄〃閰嶈壊.test_閫変腑鍒殑鏂规鏃舵鍦ㄧ敤浠嶈摑_鍏朵綑姝ｅ父) ... ok
+test_閫変腑姝ｅ湪鐢ㄦ椂鏂囧瓧鏄摑鑹?(test_settings_list.鍒楄〃閰嶈壊.test_閫変腑姝ｅ湪鐢ㄦ椂鏂囧瓧鏄摑鑹? ... ok
+test_搴曡竟妗嗙嚎鍦ㄦ嫋鎷藉尯涔嬩笂 (test_window_pos.浣嶇疆淇濇寔.test_搴曡竟妗嗙嚎鍦ㄦ嫋鎷藉尯涔嬩笂) ... ok
+test_鎷栬繃鍚庡脊鏂拌瘧鏂囦笉鍥炲彸涓?(test_window_pos.浣嶇疆淇濇寔.test_鎷栬繃鍚庡脊鏂拌瘧鏂囦笉鍥炲彸涓? ... ok
+test_娌℃嫋杩囧脊鏂拌瘧鏂囧洖鍙充笂 (test_window_pos.浣嶇疆淇濇寔.test_娌℃嫋杩囧脊鏂拌瘧鏂囧洖鍙充笂) ... ok
+test_淇濆瓨褰撳墠鏂规鏃т綅缃皟鐢ㄤ繚鐣欒嚜瀹氫箟鍊?(test_zh2en_config.涓瘧鑻遍厤缃?test_淇濆瓨褰撳墠鏂规鏃т綅缃皟鐢ㄤ繚鐣欒嚜瀹氫箟鍊? ... ok
+test_淇濆瓨褰撳墠鏂规绌哄瓧绗︿覆鍥為€€榛樿 (test_zh2en_config.涓瘧鑻遍厤缃?test_淇濆瓨褰撳墠鏂规绌哄瓧绗︿覆鍥為€€榛樿) ... ok
+test_淇濆瓨鏂规鑷畾涔夊€煎線杩斾笖鐪佺暐鏃朵繚鐣欐棫鍊?(test_zh2en_config.涓瘧鑻遍厤缃?test_淇濆瓨鏂规鑷畾涔夊€煎線杩斾笖鐪佺暐鏃朵繚鐣欐棫鍊? ... ok
+test_鎵佸钩鏃ч厤缃洖濉粯璁ゅ苟淇濈暀鍏朵粬瀛楁 (test_zh2en_config.涓瘧鑻遍厤缃?test_鎵佸钩鏃ч厤缃洖濉粯璁ゅ苟淇濈暀鍏朵粬瀛楁) ... ok
+test_鏂板缓绌烘柟妗堝甫榛樿涓瘧鑻辨彁绀鸿瘝 (test_zh2en_config.涓瘧鑻遍厤缃?test_鏂板缓绌烘柟妗堝甫榛樿涓瘧鑻辨彁绀鸿瘝) ... ok
+test_鏃2鏂规缂轰腑璇戣嫳鎻愮ず璇嶅洖濉粯璁や笖纾佺洏涓嶆彁鍓嶉噸鍐?(test_zh2en_config.涓瘧鑻遍厤缃?test_鏃2鏂规缂轰腑璇戣嫳鎻愮ず璇嶅洖濉粯璁や笖纾佺洏涓嶆彁鍓嶉噸鍐? ... ok
+test_None杩斿洖鍋?(test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_None杩斿洖鍋? ... ok
+test_鎵╁睍A鍖鸿繑鍥炵湡 (test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_鎵╁睍A鍖鸿繑鍥炵湡) ... ok
+test_娣峰悎涓嫳杩斿洖鐪?(test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_娣峰悎涓嫳杩斿洖鐪? ... ok
+test_绌哄瓧绗︿覆杩斿洖鍋?(test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_绌哄瓧绗︿覆杩斿洖鍋? ... ok
+test_绾腑鏂囪繑鍥炵湡 (test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_绾腑鏂囪繑鍥炵湡) ... ok
+test_绾爣鐐硅繑鍥炲亣 (test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_绾爣鐐硅繑鍥炲亣) ... ok
+test_绾嫳鏂囧崟璇嶈繑鍥炲亣 (test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_绾嫳鏂囧崟璇嶈繑鍥炲亣) ... ok
+test_绾嫳鏂囧彞瀛愯繑鍥炲亣 (test_zh_detect.涓枃璇嗗埆娴嬭瘯.test_绾嫳鏂囧彞瀛愯繑鍥炲亣) ... ok
+test_None浠嶈蛋text (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_None浠嶈蛋text) ... ok
+test_娣峰悎涓嫳璧皕h (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_娣峰悎涓嫳璧皕h) ... ok
+test_绌烘枃鏈粛璧皌ext (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_绌烘枃鏈粛璧皌ext) ... ok
+test_绾腑鏂囪蛋zh (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_绾腑鏂囪蛋zh) ... ok
+test_绾爣鐐逛粛璧皌ext (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_绾爣鐐逛粛璧皌ext) ... ok
+test_鑻辨枃鍗曡瘝浠嶈蛋word (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_鑻辨枃鍗曡瘝浠嶈蛋word) ... ok
+test_鑻辨枃鍙ュ瓙浠嶈蛋text (test_zh_detect.鎰忓浘鍒嗘淳娴嬭瘯.test_鑻辨枃鍙ュ瓙浠嶈蛋text) ... ok
+test_run_intent_zh浣跨敤鑷畾涔夋彁绀鸿瘝 (test_zh_en.涓瘧鑻?test_run_intent_zh浣跨敤鑷畾涔夋彁绀鸿瘝) ... ok
+test_run_intent_zh绌鸿繑鍥濫MPTY澶辫触 (test_zh_en.涓瘧鑻?test_run_intent_zh绌鸿繑鍥濫MPTY澶辫触) ... ok
+test_run_intent_zh杩斿洖鑻辨枃璇戞枃 (test_zh_en.涓瘧鑻?test_run_intent_zh杩斿洖鑻辨枃璇戞枃) ... ok
+test_word_text璺緞涓嶅彈褰卞搷 (test_zh_en.涓瘧鑻?test_word_text璺緞涓嶅彈褰卞搷) ... ok
+test_鍥哄畾鎸囦护閫忎紶骞惰繑鍥炶瘧鏂?(test_zh_en.涓瘧鑻?test_鍥哄畾鎸囦护閫忎紶骞惰繑鍥炶瘧鏂? ... ok
+test_绌哄け璐ユ秷鎭笉鍐嶈鑻辨枃 (test_zh_en.涓瘧鑻?test_绌哄け璐ユ秷鎭笉鍐嶈鑻辨枃) ... ok
+test_绌烘枃鏈洿鎺ヨ繑鍥炵┖涓嶈皟鎺ュ彛 (test_zh_en.涓瘧鑻?test_绌烘枃鏈洿鎺ヨ繑鍥炵┖涓嶈皟鎺ュ彛) ... ok
+test_绌虹櫧瀛楃涓插洖閫€榛樿 (test_zh_en.涓瘧鑻?test_绌虹櫧瀛楃涓插洖閫€榛樿) ... ok
+test_缂虹渷鎻愮ず璇嶅洖閫€榛樿 (test_zh_en.涓瘧鑻?test_缂虹渷鎻愮ず璇嶅洖閫€榛樿) ... ok
+test_鑷畾涔夋彁绀鸿瘝閫忎紶 (test_zh_en.涓瘧鑻?test_鑷畾涔夋彁绀鸿瘝閫忎紶) ... ok
+
+----------------------------------------------------------------------
+Ran 119 tests in 3.492s
+
+OK

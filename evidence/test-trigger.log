@@ -1,0 +1,19 @@
+=== 红：新纯逻辑模块还不存在 ===
+python -m unittest tests.test_trigger -v
+Ran 1 test  FAILED (errors=1)   # ImportError: cannot import name from 'app'... translator_trigger 不存在
+
+=== 红：接线未做（纯逻辑已绿后） ===
+python -m unittest tests.test_trigger
+Ran 14 tests  FAILED (failures=5)
+   接线组 4 条（两下才触发/单下不触发/组合挡板/等待取消）——旧代码仍单下触发
+   轻点判定 1 条（test_防抖期后双击恢复可用）——测试自身时间戳倒退，已修正
+
+=== 绿 ===
+python -m unittest tests.test_trigger.轻点判定
+Ran 10 tests  OK
+python -m unittest tests.test_trigger
+Ran 14 tests  OK
+
+=== 全量 ===
+python -m unittest discover -s tests
+Ran 133 tests  OK
