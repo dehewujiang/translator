@@ -1,0 +1,141 @@
+227 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+228 INFO: Python: 3.13.7
+259 INFO: Platform: Windows-10-10.0.18363-SP0
+259 INFO: Python environment: C:\Python313
+263 INFO: Removing temporary files and cleaning cache in C:\Users\Administrator\AppData\Local\pyinstaller
+273 INFO: Module search paths (PYTHONPATH):
+['D:\\10_project\\translator',
+ 'C:\\Python313\\python313.zip',
+ 'C:\\Python313\\DLLs',
+ 'C:\\Python313\\Lib',
+ 'C:\\Python313',
+ 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages',
+ 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\win32',
+ 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\win32\\lib',
+ 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\Pythonwin',
+ 'C:\\Python313\\Lib\\site-packages',
+ 'D:\\10_project\\translator']
+C:\Users\Administrator\AppData\Roaming\Python\Python313\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.6.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+1443 INFO: checking Analysis
+1444 INFO: Building Analysis because Analysis-00.toc is non existent
+1444 INFO: Looking for Python shared library...
+1444 INFO: Using Python shared library: C:\Python313\python313.dll
+1444 INFO: Running Analysis Analysis-00.toc
+1444 INFO: Target bytecode optimization level: 0
+1444 INFO: Initializing module dependency graph...
+1445 INFO: Initializing module graph hook caches...
+1466 INFO: Analyzing modules for base_library.zip ...
+3076 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+3579 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+5281 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+6538 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+7095 INFO: Caching module dependency graph...
+7146 INFO: Analyzing D:\10_project\translator\app.py
+7260 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+7266 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+7269 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+7785 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+7833 INFO: Processing standard module hook 'hook-urllib3.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+8079 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8081 INFO: SetuptoolsInfo: initializing cached setuptools info...
+8825 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+8840 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+8897 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+8900 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8973 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+8980 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8981 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+8997 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8997 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+9180 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9617 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+9742 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+10698 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10901 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+10904 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11404 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11404 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+11475 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+11507 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11508 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+11899 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11900 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+12634 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12635 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+13366 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+13524 INFO: Processing standard module hook 'hook-chardet.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+14415 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+15660 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+16116 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+16499 INFO: Processing standard module hook 'hook-pystray.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+16898 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+16969 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+16996 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+17213 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+17611 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+18302 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+19556 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+19634 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21717 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+21981 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+22446 INFO: Processing module hooks (post-graph stage)...
+22455 WARNING: Hidden import "ascii__mypyc" not found!
+22456 WARNING: Hidden import "confusion__mypyc" not found!
+22456 WARNING: Hidden import "escape__mypyc" not found!
+22457 WARNING: Hidden import "language__mypyc" not found!
+22458 WARNING: Hidden import "magic__mypyc" not found!
+22459 WARNING: Hidden import "orchestrator__mypyc" not found!
+22460 WARNING: Hidden import "postprocess__mypyc" not found!
+22461 WARNING: Hidden import "statistical__mypyc" not found!
+22462 WARNING: Hidden import "structural__mypyc" not found!
+22462 WARNING: Hidden import "utf1632__mypyc" not found!
+22463 WARNING: Hidden import "utf8__mypyc" not found!
+22464 WARNING: Hidden import "validity__mypyc" not found!
+23023 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+23646 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks'
+23663 INFO: Performing binary vs. data reclassification (952 entries)
+23889 INFO: Looking for ctypes DLLs
+24006 INFO: Analyzing run-time hooks ...
+24010 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+24014 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+24017 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+24020 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+24022 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+24023 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+24059 INFO: Creating base_library.zip...
+24083 INFO: Looking for dynamic libraries
+C:\Users\Administrator\AppData\Roaming\Python\Python313\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.6.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+25469 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy.libs']
+25470 INFO: Extra DLL search directories (PATH): []
+26576 INFO: Warnings written to D:\10_project\translator\build\∑≠“Î–°÷˙ ÷\warn-∑≠“Î–°÷˙ ÷.txt
+26659 INFO: Graph cross-reference written to D:\10_project\translator\build\∑≠“Î–°÷˙ ÷\xref-∑≠“Î–°÷˙ ÷.html
+26722 INFO: checking PYZ
+26722 INFO: Building PYZ because PYZ-00.toc is non existent
+26722 INFO: Building PYZ (ZlibArchive) D:\10_project\translator\build\∑≠“Î–°÷˙ ÷\PYZ-00.pyz
+27638 INFO: Building PYZ (ZlibArchive) D:\10_project\translator\build\∑≠“Î–°÷˙ ÷\PYZ-00.pyz completed successfully.
+27686 INFO: checking PKG
+27686 INFO: Building PKG because PKG-00.toc is non existent
+27686 INFO: Building PKG (CArchive) ∑≠“Î–°÷˙ ÷.pkg
+39108 INFO: Building PKG (CArchive) ∑≠“Î–°÷˙ ÷.pkg completed successfully.
+39129 INFO: Bootloader C:\Users\Administrator\AppData\Roaming\Python\Python313\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+39129 INFO: checking EXE
+39129 INFO: Building EXE because EXE-00.toc is non existent
+39129 INFO: Building EXE from EXE-00.toc
+39133 INFO: Copying bootloader EXE to D:\10_project\translator\dist\∑≠“Î–°÷˙ ÷.exe
+39140 INFO: Copying icon to EXE
+39145 INFO: Copying 0 resources to EXE
+39145 INFO: Embedding manifest in EXE
+39148 INFO: Appending PKG archive to EXE
+39174 INFO: Fixing EXE headers
+39384 INFO: Building EXE from EXE-00.toc completed successfully.
+39400 INFO: Build complete! The results are available in: D:\10_project\translator\dist
+=== ÊâìÂåÖÔºà2026-11-09ÔºåÂê´‰∏≠ËØëËã± + ÊèêÁ§∫ËØçÂèØÈÖç + Ctrl ÂèåÂáª‰∏âÊâπÊîπÂä®Ôºâ ===
+python -m unittest discover -s tests ‚Üí 133 tests OK
+python -m PyInstaller --noconfirm --clean ÁøªËØëÂ∞èÂä©Êâã.spec ‚Üí Build complete
+dist/ÁøªËØëÂ∞èÂä©Êâã.exe  37,707,120 Â≠óËäÇ
+
+=== ÂÜíÁÉü ===
+ÂÅúÊéâÊ∫êÁ†ÅÁâàÔºàÈò≤ÂçïÂÆû‰æãÊã¶Êà™Ôºâ‚Üí ÂêØÂä® exe ‚Üí 8 ÁßíÂ≠òÊ¥ª
+Ëß¶Âèë SHOW ‚Üí Á™óÂè£ 475x530 Áâ©ÁêÜÂÉèÁ¥†Ôºà=380 ÈÄªËæëÂÆΩÔºå125% Áº©ÊîæÔºâ‚Äî‚Äî‰∏éÊ∫êÁ†ÅÁâà‰∏ÄËá¥
