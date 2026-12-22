@@ -43,6 +43,7 @@ from translator_theme import (
     CARD_BG,
     ACCENT,
     ACCENT_HOVER,
+    ACCENT_FG,
     HOVER_BG,
     EDGE,
     PAGE_BG,
@@ -121,12 +122,11 @@ class SettingsWindowMixin:
         tk.Frame(win, width=1, bg=LINE).pack(side="left", fill="y")
 
         tk.Label(
-            left, text="方案（点一下就换）", font=SRC_FONT, fg=SUB_FG, bg=页底,
+            left, text="方案（点一下就换）", font=LBL_FONT, fg=SUB_FG, bg=页底,
             anchor="w",
         ).pack(fill="x", padx=px(20), pady=(px(18), px(8)))
         list_wrap = tk.Frame(
-            left, bg=CARD_BG, bd=0,
-            highlightthickness=1, highlightbackground=EDGE, highlightcolor=ACCENT,
+            left, bg=CARD_BG, bd=0, highlightthickness=0,
         )
         list_wrap.pack(fill="both", expand=True, padx=px(20), pady=(0, px(8)))
         self.prof_list = tk.Listbox(
@@ -186,7 +186,7 @@ class SettingsWindowMixin:
         )
         if not self._s_add_imgs:
             try:
-                add_btn.configure(image="", bg=HOVER_BG, activebackground="#E6E9EF")
+                add_btn.configure(image="", bg=HOVER_BG, activebackground=SECONDARY_HOVER)
             except Exception:
                 pass
         add_btn.pack(fill="x", padx=px(20), pady=(0, px(16)))
@@ -222,7 +222,7 @@ class SettingsWindowMixin:
 
         def 字段名(text):
             return tk.Label(
-                body, text=text, font=SRC_FONT, fg=SUB_FG, bg=CARD_BG, anchor="w"
+                body, text=text, font=LBL_FONT, fg=SUB_FG, bg=CARD_BG, anchor="w"
             )
 
         def 提示(text):
@@ -234,8 +234,8 @@ class SettingsWindowMixin:
             e = tk.Entry(
                 parent if parent is not None else body,
                 textvariable=var, font=FONT, relief="flat", bd=0,
-                highlightthickness=1, highlightbackground=EDGE, highlightcolor=ACCENT,
-                bg=CARD_BG, fg=MAIN_FG, insertbackground=MAIN_FG,
+                highlightthickness=1, highlightbackground=HOVER_BG, highlightcolor=ACCENT,
+                bg=HOVER_BG, fg=MAIN_FG, insertbackground=MAIN_FG,
             )
             if show:
                 e.configure(show=show)
@@ -257,7 +257,7 @@ class SettingsWindowMixin:
             钥匙行, text="显示", command=self._toggle_key_show,
             relief="flat", bd=0, highlightthickness=0, cursor="hand2",
             takefocus=0, bg=CARD_BG, fg=SUB_FG, activebackground=HOVER_BG,
-            activeforeground=SUB_FG, font=("微软雅黑", 9), width=5, padx=px(2),
+            activeforeground=SUB_FG, font=LBL_FONT, width=5, padx=px(2),
         )
         self.key_toggle.pack(side="right", padx=(px(6), 0), fill="y")
         提示("去官网申请，粘贴到这里").pack(fill="x", pady=(px(3), 0))
@@ -271,8 +271,8 @@ class SettingsWindowMixin:
         self.s_prompt_text = tk.Text(
             body, height=4, width=1, font=SRC_FONT, wrap="word",
             relief="flat", bd=0, highlightthickness=1,
-            highlightbackground=EDGE, highlightcolor=ACCENT,
-            bg=CARD_BG, fg=MAIN_FG, insertbackground=MAIN_FG,
+            highlightbackground=HOVER_BG, highlightcolor=ACCENT,
+            bg=HOVER_BG, fg=MAIN_FG, insertbackground=MAIN_FG,
             padx=px(6), pady=px(4),
         )
         self.s_prompt_text.pack(fill="both", expand=True, pady=(px(4), 0))
@@ -281,8 +281,8 @@ class SettingsWindowMixin:
         self.s_prompt_zh2en_text = tk.Text(
             body, height=3, width=1, font=SRC_FONT, wrap="word",
             relief="flat", bd=0, highlightthickness=1,
-            highlightbackground=EDGE, highlightcolor=ACCENT,
-            bg=CARD_BG, fg=MAIN_FG, insertbackground=MAIN_FG,
+            highlightbackground=HOVER_BG, highlightcolor=ACCENT,
+            bg=HOVER_BG, fg=MAIN_FG, insertbackground=MAIN_FG,
             padx=px(6), pady=px(4),
         )
         self.s_prompt_zh2en_text.pack(fill="both", expand=True, pady=(px(4), 0))
@@ -313,8 +313,8 @@ class SettingsWindowMixin:
             row, text="保存", command=self._settings_save,
             image=self._s_save_imgs.get("normal"), compound="center",
             relief="flat", bd=0, highlightthickness=0, cursor="hand2",
-            takefocus=0, bg=CARD_BG, fg="#FFFFFF",
-            activebackground=CARD_BG, activeforeground="#FFFFFF",
+            takefocus=0, bg=CARD_BG, fg=ACCENT_FG,
+            activebackground=CARD_BG, activeforeground=ACCENT_FG,
             font=FONT, width=px(88), height=px(32), padx=0, pady=0,
         )
         if not self._s_save_imgs:
@@ -345,7 +345,7 @@ class SettingsWindowMixin:
         if not self._s_del_imgs:
             try:
                 del_btn.configure(
-                    image="", bg=HOVER_BG, activebackground="#E6E9EF"
+                    image="", bg=HOVER_BG, activebackground=SECONDARY_HOVER
                 )
             except Exception:
                 pass
@@ -370,7 +370,7 @@ class SettingsWindowMixin:
         if not self._s_test_imgs:
             try:
                 self.test_btn.configure(
-                    image="", bg=HOVER_BG, activebackground="#E6E9EF"
+                    image="", bg=HOVER_BG, activebackground=SECONDARY_HOVER
                 )
             except Exception:
                 pass

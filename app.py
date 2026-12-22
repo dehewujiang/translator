@@ -65,9 +65,9 @@ except Exception:
     HAS_PYSTRAY = False
 
 from translator_theme import (
-    FONT, SRC_FONT, LBL_FONT, WORD_FONT, PHON_FONT, POS_FONT, EN_FONT,
+    FONT, SRC_FONT, LBL_FONT, WORD_FONT, PHON_FONT, POS_FONT, EN_FONT, TITLE_FONT,
     MAIN_FG, SUB_FG, FAINT_FG, ICON_FG, LINE, CARD_BG, EDGE,
-    ACCENT, ACCENT_HOVER, HOVER_BG, KEY_COLOR, SCROLL_THUMB, SCROLL_ACTIVE,
+    ACCENT, ACCENT_HOVER, ACCENT_FG, HOVER_BG, KEY_COLOR, SCROLL_THUMB, SCROLL_ACTIVE,
     EXAMPLE_FG, DIV_HOVER, ACCENT_TEXT,
     PAD_X, HAS_PIL, ICON_BTN, _Tip, _make_tray_image,
     _make_copy_image, _make_close_image, _make_chevron_image,
@@ -268,7 +268,7 @@ class App(SettingsWindowMixin):
         self.status_label = tk.Label(
             self.header,
             textvariable=self.status_var,
-            font=("微软雅黑", 9),
+            font=LBL_FONT,
             foreground=SUB_FG,
             background=CARD_BG,
         )
@@ -294,7 +294,7 @@ class App(SettingsWindowMixin):
             takefocus=0,
             highlightthickness=0,
         )
-        self.close_btn.pack(side="right", padx=(px(4), 0))
+        self.close_btn.pack(side="right", padx=(px(2), px(2)))
         self.copy_btn = tk.Button(
             self.header,
             image=self._copy_img,
@@ -309,7 +309,7 @@ class App(SettingsWindowMixin):
             takefocus=0,
             highlightthickness=0,
         )
-        self.copy_btn.pack(side="right", padx=(0, px(8)))
+        self.copy_btn.pack(side="right", padx=(px(2), px(2)))
         self.copy_btn.bind("<Enter>", lambda e: self._tip_show("复制译文", e))
         self.copy_btn.bind("<Leave>", self._tip_hide)
         self.close_btn.bind("<Enter>", lambda e: self._tip_show("关闭", e))
@@ -336,7 +336,7 @@ class App(SettingsWindowMixin):
             takefocus=0,
             highlightthickness=0,
         )
-        self.pin_btn.pack(side="right", padx=(0, px(2)))
+        self.pin_btn.pack(side="right", padx=(px(2), px(2)))
         self.pin_btn.bind("<Enter>", self._pin_hover_in)
         self.pin_btn.bind("<Leave>", self._pin_hover_out)
 
@@ -489,9 +489,9 @@ class App(SettingsWindowMixin):
             relief="flat",
             bd=0,
             bg=CARD_BG,
-            fg="#ffffff",
-            activeforeground="#ffffff",
-            font=("微软雅黑", 11),
+            fg=ACCENT_FG,
+            activeforeground=ACCENT_FG,
+            font=FONT,
             cursor="hand2",
             width=px(96),
             height=px(32),
@@ -526,7 +526,7 @@ class App(SettingsWindowMixin):
             bd=0,
             bg=CARD_BG,
             fg=ICON_FG,
-            font=("微软雅黑", 13),
+            font=TITLE_FONT,
             activebackground=HOVER_BG,
             activeforeground=ICON_FG,
             cursor="hand2",
@@ -853,7 +853,7 @@ class App(SettingsWindowMixin):
                 self.root,
                 image=self._grip_img,
                 text="" if self._grip_img else "⋰",
-                font=("微软雅黑", 11),
+                font=FONT,
                 foreground=SUB_FG,
                 background=CARD_BG,
                 bd=0,

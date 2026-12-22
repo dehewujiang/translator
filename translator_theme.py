@@ -20,14 +20,15 @@ except Exception:
     ImageTk = None
     HAS_PIL = False
 
+# 三级字号：标题 13 粗 / 正文 11 / 小字 10（全应用只用这三套）
+TITLE_FONT = ("微软雅黑", 13, "bold")
 FONT = ("微软雅黑", 11)
-SRC_FONT = ("微软雅黑", 10)
-EN_FONT = ("Segoe UI", 10)
-LBL_FONT = ("微软雅黑", 8)
-TITLE_FONT = ("微软雅黑", 10)
-WORD_FONT = ("微软雅黑", 13, "bold")
-PHON_FONT = ("Segoe UI", 10)
-POS_FONT = ("微软雅黑", 10, "bold")
+SRC_FONT = FONT
+EN_FONT = FONT
+LBL_FONT = ("微软雅黑", 10)
+WORD_FONT = TITLE_FONT
+PHON_FONT = LBL_FONT
+POS_FONT = LBL_FONT
 def _系统是深色():
     """读 Windows 的"应用使用浅色主题"开关；读不到就当浅色。"""
     try:
@@ -65,54 +66,56 @@ if DARK:
 
 if DARK:
     MAIN_FG = "#E8EBEF"
-    SUB_FG = "#AAB3BE"
-    FAINT_FG = "#98A2AF"
-    LINE = "#2E353D"
-    CARD_BG = "#1E2227"
+    SUB_FG = "#B0B9C4"
+    FAINT_FG = "#909AA7"
+    LINE = "#262C34"
+    CARD_BG = "#1C2025"
     EDGE = "#3A424C"
-    HOVER_BG = "#2A3138"
-    ICON_FG = "#A9B3BF"
-    SCROLL_THUMB = "#4A535E"
-    SCROLL_ACTIVE = "#63707E"
-    PAGE_BG = "#16191D"
+    HOVER_BG = "#262C34"
+    ICON_FG = "#909AA7"
+    SCROLL_THUMB = "#3A424C"
+    SCROLL_ACTIVE = "#909AA7"
+    PAGE_BG = "#15181C"
     SELECT_BG = "#26313E"
     SELECT_FG_ACCENT = "#9DBBFF"
-    TIP_BG = "#3B424B"
+    TIP_BG = "#2A2F36"
     TIP_FG = "#FFFFFF"
-    EXAMPLE_FG = "#AAB3BE"
-    DIV_HOVER = "#4A6A8F"
-    SECONDARY_HOVER = "#333B44"
-    SECONDARY_PRESS = "#3C4650"
+    EXAMPLE_FG = "#B0B9C4"
+    DIV_HOVER = "#26313E"
+    SECONDARY_HOVER = "#2E353D"
+    SECONDARY_PRESS = "#3A424C"
     ACCENT_TEXT = "#9DBBFF"
     ERROR_FG = "#FF9A8A"
 else:
     MAIN_FG = "#14171A"
-    SUB_FG = "#5B6470"
-    FAINT_FG = "#6B7686"
-    LINE = "#EBEEF2"
+    SUB_FG = "#4B5563"
+    FAINT_FG = "#6B7280"
+    LINE = "#ECEFF3"
     CARD_BG = "#FFFFFF"
-    EDGE = "#E6E9EF"
-    HOVER_BG = "#F2F4F7"
-    ICON_FG = "#6F7B8A"
+    EDGE = "#E2E6EC"
+    HOVER_BG = "#F4F6F8"
+    ICON_FG = "#6B7280"
     SCROLL_THUMB = "#C9D0DA"
-    SCROLL_ACTIVE = "#A9B2BD"
-    PAGE_BG = "#F7F8FA"
+    SCROLL_ACTIVE = "#6B7280"
+    PAGE_BG = "#F4F6F8"
     SELECT_BG = "#E8EFFF"
     SELECT_FG_ACCENT = "#1D4ED8"
     TIP_BG = "#2A2F36"
     TIP_FG = "#FFFFFF"
-    EXAMPLE_FG = "#323130"
-    DIV_HOVER = "#B3D7F5"
-    SECONDARY_HOVER = "#E6E9EF"
-    SECONDARY_PRESS = "#DCE0E6"
+    EXAMPLE_FG = "#4B5563"
+    DIV_HOVER = "#E8EFFF"
+    SECONDARY_HOVER = "#ECEFF3"
+    SECONDARY_PRESS = "#E2E6EC"
     ACCENT_TEXT = "#2563EB"
     ERROR_FG = "#C0392B"
 
 ACCENT = "#2563EB"
 ACCENT_HOVER = "#1D4ED8"
-ACCENT_PRESS = "#1E40AF"
+ACCENT_PRESS = ACCENT_HOVER
+ACCENT_FG = "#FFFFFF"
 KEY_COLOR = "#FF00FE"
-RADIUS = px(12)
+RADIUS = px(12)          # 大圆角：卡片 + 按钮
+SMALL_RADIUS = px(4)     # 小圆角：提示气泡 + 图标细节
 PAD_X = px(18)
 ICON_BTN = px(28)
 
@@ -122,11 +125,21 @@ def _hex_to_rgb(颜色):
     return (int(颜色[0:2], 16), int(颜色[2:4], 16), int(颜色[4:6], 16))
 
 
+def _字形图标(字, 边, 色, 比例=0.60):
+    """系统图标字体（Segoe MDL2 Assets）字形居中成图；字体不可用会抛异常，由调用方退回手绘。"""
+    font = ImageFont.truetype("segmdl2.ttf", max(8, round(边 * 比例)))
+    画 = Image.new("RGBA", (边, 边), (0, 0, 0, 0))
+    ImageDraw.Draw(画).text(
+        (边 / 2, 边 / 2 + 1), 字, font=font, fill=_hex_to_rgb(色) + (255,), anchor="mm"
+    )
+    return ImageTk.PhotoImage(画)
+
+
 def _make_tray_image():
     """64x64 蓝色圆底 + 白色译字，不依赖外部图片文件。"""
     img = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    d.ellipse([2, 2, 61, 61], fill=(30, 120, 255, 255))
+    d.ellipse([2, 2, 61, 61], fill=_hex_to_rgb(ACCENT) + (255,))
     try:
         # 中文用微软雅黑，找不到就用默认字体
         font = ImageFont.truetype("msyh.ttc", 30)
@@ -154,6 +167,10 @@ def _图标底布(边=32):
 
 def _make_copy_image(边=32):
     """复制图标：后纸纯描边 + 前纸白底填充再描边，遮挡关系才读得出来。"""
+    try:
+        return _字形图标("\uE8C8", 边, ICON_FG)
+    except Exception:
+        pass
     画 = _图标底布(边)
     d = ImageDraw.Draw(画)
     灰 = _hex_to_rgb(ICON_FG)
@@ -161,12 +178,12 @@ def _make_copy_image(边=32):
     # 后纸（右上）：只描边，不填充
     d.rounded_rectangle(
         [中 - px(2), 中 - px(9), 中 + px(8), 中 + px(1)],
-        radius=px(2), outline=灰 + (255,), width=max(1, px(2)),
+        radius=SMALL_RADIUS, outline=灰 + (255,), width=max(1, px(2)),
     )
     # 前纸（左下）：白底填充 + 描边，盖住后纸的交叠处
     d.rounded_rectangle(
         [中 - px(8), 中 - px(3), 中 + px(2), 中 + px(9)],
-        radius=px(2),
+        radius=SMALL_RADIUS,
         fill=_hex_to_rgb(CARD_BG) + (255,),
         outline=灰 + (255,),
         width=max(1, px(2)),
@@ -176,6 +193,10 @@ def _make_copy_image(边=32):
 
 def _make_close_image(边=32):
     """关闭 ✕：两笔细线，低对比灰。"""
+    try:
+        return _字形图标("\uE8BB", 边, ICON_FG)
+    except Exception:
+        pass
     画 = _图标底布(边)
     d = ImageDraw.Draw(画)
     灰 = _hex_to_rgb(ICON_FG)
@@ -217,7 +238,11 @@ def _make_grip_image(边=32):
 
 
 def _make_pin_image(钉住=False, 边=32):
-    """图钉：针头圆在右上、针尖指向左下；没钉灰描边，钉住蓝填充，一眼区分。"""
+    """图钉：斜图钉，没钉空心灰描边，钉住实心强调色，一眼区分。"""
+    try:
+        return _字形图标("\uE842" if 钉住 else "\uE840", 边, ACCENT_TEXT if 钉住 else ICON_FG)
+    except Exception:
+        pass
     画 = _图标底布(边)
     d = ImageDraw.Draw(画)
     色 = _hex_to_rgb(ACCENT) if 钉住 else _hex_to_rgb(ICON_FG)
@@ -236,7 +261,11 @@ def _make_pin_image(钉住=False, 边=32):
 
 
 def _make_gear_image(边=32):
-    """齿轮：18px 外径、6 齿、机身 r=6.5；16px/8 齿在小尺寸下会糊成一团。"""
+    """齿轮：系统设置同款齿轮，线宽与其他图标一致。"""
+    try:
+        return _字形图标("\uE713", 边, ICON_FG, 0.62)
+    except Exception:
+        pass
     画 = _图标底布(边)
     d = ImageDraw.Draw(画)
     灰 = _hex_to_rgb(ICON_FG)
@@ -267,8 +296,8 @@ def _make_gear_image(边=32):
     return ImageTk.PhotoImage(画)
 
 
-def _make_primary_button_image(状态="normal", 宽=96, 高=32, 半径=8):
-    """翻译主按钮底图：圆角 8px 纯色块；Tk 原生按钮画不出圆角。"""
+def _make_primary_button_image(状态="normal", 宽=96, 高=32, 半径=12):
+    """翻译主按钮底图：圆角纯色块；Tk 原生按钮画不出圆角。"""
     色 = {"normal": ACCENT, "hover": ACCENT_HOVER, "press": ACCENT_PRESS}.get(
         状态, ACCENT
     )
@@ -284,7 +313,7 @@ def _make_primary_button_image(状态="normal", 宽=96, 高=32, 半径=8):
     return ImageTk.PhotoImage(画)
 
 
-def _make_secondary_button_image(状态="normal", 宽=96, 高=32, 半径=8):
+def _make_secondary_button_image(状态="normal", 宽=96, 高=32, 半径=12):
     """次要按钮底图：圆角浅灰块；+ 新方案 / 删除 共用。"""
     色 = {"normal": HOVER_BG, "hover": SECONDARY_HOVER, "press": SECONDARY_PRESS}.get(
         状态, HOVER_BG
@@ -410,7 +439,7 @@ def _make_tip_image(文本):
     # 而色键只能抠纯透明，所以覆盖过半才留，否则全透。
     遮 = Image.new("L", (W * 超, H * 超), 0)
     ImageDraw.Draw(遮).rounded_rectangle(
-        [0, 0, W * 超 - 1, H * 超 - 1], radius=px(6) * 超, fill=255
+        [0, 0, W * 超 - 1, H * 超 - 1], radius=SMALL_RADIUS * 超, fill=255
     )
     遮 = 遮.resize((W, H), Image.LANCZOS).point(lambda v: 255 if v >= 128 else 0)
     画 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -461,15 +490,15 @@ class _Tip:
                     except Exception:
                         pass
                     标 = tk.Label(
-                        w, text=文本, font=("微软雅黑", 9),
+                        w, text=文本, font=LBL_FONT,
                         foreground=TIP_FG, background=self._深底,
                         bd=0, highlightthickness=0, padx=px(8), pady=px(4),
                     )
                     标.pack()
             else:
                 标 = tk.Label(
-                    w, text=文本, font=("微软雅黑", 9),
-                    foreground="#FFFFFF", background=self._深底,
+                    w, text=文本, font=LBL_FONT,
+                    foreground=TIP_FG, background=self._深底,
                     bd=0, highlightthickness=0, padx=px(8), pady=px(4),
                 )
                 标.pack()
